@@ -1,0 +1,17 @@
+# Secrets — never commit these
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated data — regenerated on first run, shouldn't be in git
+atlas.db
+qdrant_data/
+qdrant_test/
+
+# OS/editor junk
+.vscode/
+.DS_Store
